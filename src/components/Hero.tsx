@@ -1,4 +1,4 @@
-import { type ReactNode } from "react";
+import { type CSSProperties, type ReactNode } from "react";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { img } from "@/lib/work";
 import { WHATSAPP_URL } from "@/lib/contact";
@@ -24,19 +24,16 @@ const stats = [
   { value: 5, suffix: "", label: "Design Categories" },
 ];
 
-/** One headline line, revealed from behind a mask so it wipes up into place. */
+/** One headline line, revealed from behind a mask so it wipes up reliably from paint. */
 function Line({ children, delay }: { children: ReactNode; delay: number }) {
   return (
     <span className="block overflow-hidden pb-[0.08em]">
-      <ScrollReveal
-        as="span"
-        className="block whitespace-nowrap"
-        delay={delay}
-        duration={950}
-        distance="110%"
+      <span
+        className="animate-hero-line block whitespace-nowrap"
+        style={{ "--line-delay": `${delay}ms` } as CSSProperties}
       >
         {children}
-      </ScrollReveal>
+      </span>
     </span>
   );
 }
@@ -50,8 +47,8 @@ export function Hero() {
       {/* Ambient background: blueprint grid + two soft glows. */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="hero-grid absolute inset-0" />
-        <div className="absolute -top-40 right-[-8%] h-[34rem] w-[34rem] rounded-full bg-gold/12 blur-[130px]" />
-        <div className="absolute bottom-[-25%] left-[-12%] h-[28rem] w-[28rem] rounded-full bg-primary/8 blur-[120px]" />
+        <div className="bg-gold/12 absolute -top-40 right-[-8%] h-[34rem] w-[34rem] rounded-full blur-[130px]" />
+        <div className="bg-primary/8 absolute bottom-[-25%] left-[-12%] h-[28rem] w-[28rem] rounded-full blur-[120px]" />
       </div>
 
       <div className="flex flex-1 items-center">
@@ -74,7 +71,7 @@ export function Hero() {
               </ScrollReveal>
             </p>
 
-            <h1 className="mt-3 font-display text-[clamp(2.35rem,7.2vw,6.25rem)] leading-[0.92] tracking-tight uppercase">
+            <h1 className="mt-3 font-display text-[clamp(2.35rem,6.5vw,6.25rem)] leading-[0.92] tracking-tight uppercase">
               <Line delay={220}>Crafting</Line>
               <Line delay={330}>
                 <span className="text-gold">Bold</span> Visuals
@@ -104,7 +101,7 @@ export function Hero() {
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition hover:border-gold/60 hover:text-gold sm:px-7 sm:py-3.5 sm:text-base"
+                  className="group hover:border-gold/60 hover:text-gold inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition sm:px-7 sm:py-3.5 sm:text-base"
                 >
                   Let&apos;s talk
                   <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -171,17 +168,17 @@ export function Hero() {
                 <ScrollReveal delay={520} direction="down" distance={42}>
                   <div className="rotate-3">
                     <div
-                      className="animate-float rounded-2xl border border-gold/30 bg-card/95 p-4 shadow-xl shadow-black/40 backdrop-blur"
+                      className="animate-float border-gold/30 rounded-2xl border bg-card/95 p-4 shadow-xl shadow-black/40 backdrop-blur"
                       style={{ animationDuration: "7s" }}
                     >
-                      <p className="text-[10px] tracking-[0.25em] text-gold uppercase">
+                      <p className="text-gold text-[10px] tracking-[0.25em] uppercase">
                         Available for
                       </p>
                       <p className="mt-1 font-display text-xl uppercase">Freelance</p>
                       <p className="mt-2 flex items-center gap-2 text-[11px] text-muted-foreground">
                         <span className="relative flex h-1.5 w-1.5">
-                          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75" />
-                          <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-gold" />
+                          <span className="bg-gold absolute inline-flex h-full w-full animate-ping rounded-full opacity-75" />
+                          <span className="bg-gold relative inline-flex h-1.5 w-1.5 rounded-full" />
                         </span>
                         Open to projects
                       </p>

@@ -34,7 +34,7 @@ export function ScrollReveal({
   direction = "up",
   distance = 40,
   blur = 0,
-  threshold = 0.15,
+  threshold = 0.01,
   as = "div",
 }: ScrollRevealProps) {
   const ref = useRef<HTMLElement | null>(null);
@@ -54,22 +54,21 @@ export function ScrollReveal({
       return;
     }
 
-    // Anything already on screen reveals on the next frame, so the browser has
-    // a starting style to transition from instead of popping in.
+    // Anything already on screen (or scrolled past) reveals immediately on the next frame.
     const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight && rect.bottom > 0) {
+    if (rect.top < window.innerHeight + 60) {
       const raf = requestAnimationFrame(() => setIsVisible(true));
       return () => cancelAnimationFrame(raf);
     }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry?.isIntersecting) {
+        if (entry?.isIntersecting || entry?.boundingClientRect.top < window.innerHeight + 60) {
           setIsVisible(true);
-          observer.unobserve(entry.target);
+          observer.disconnect();
         }
       },
-      { threshold, rootMargin: "0px 0px -60px 0px" },
+      { threshold, rootMargin: "80px 0px 40px 0px" },
     );
 
     observer.observe(el);

@@ -86,7 +86,7 @@ const aboutCards = [
       "Graphic Designer — Monochrome FX",
     ],
   },
-  { title: "Education", items: ["Diploma in Graphic Design", "Skillopt, Nilambur"] },
+  { title: "Education", items: ["B.Com", "Diploma in Graphic Design", "Skillopt, Nilambur"] },
   { title: "Software", items: ["Photoshop", "Illustrator", "InDesign", "Canva"] },
   { title: "Soft skills", items: ["Attention to detail", "Creative thinking", "Time management"] },
   { title: "Interests", items: ["Design", "Art & Craft"] },
@@ -125,10 +125,10 @@ function Index() {
                   branding, social media, packaging and print. I like ideas that are simple, warm
                   and easy to remember — and I keep polishing until the details are right.
                 </p>
-                <div className="flex items-center gap-3 text-xs tracking-[0.25em] text-gold uppercase">
+                <div className="text-gold flex items-center gap-3 text-xs tracking-[0.25em] uppercase">
                   <span className="relative flex h-1.5 w-1.5">
-                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75" />
-                    <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-gold" />
+                    <span className="bg-gold absolute inline-flex h-full w-full animate-ping rounded-full opacity-75" />
+                    <span className="bg-gold relative inline-flex h-1.5 w-1.5 rounded-full" />
                   </span>
                   Open to freelance &amp; remote projects
                 </div>
@@ -187,9 +187,9 @@ function Index() {
                   <div className="group panel relative h-full overflow-hidden p-7 transition-all duration-500 hover:-translate-y-1 hover:border-gold/50 hover:shadow-2xl hover:shadow-gold/10">
                     <span
                       aria-hidden
-                      className="absolute -top-12 -right-12 h-32 w-32 rounded-full bg-gold/10 opacity-0 blur-2xl transition duration-500 group-hover:opacity-100"
+                      className="bg-gold/10 absolute -top-12 -right-12 h-32 w-32 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-100"
                     />
-                    <span className="flex h-12 w-12 items-center justify-center rounded-xl border border-gold/30 bg-gold/10 text-gold transition duration-500 group-hover:-translate-y-1 group-hover:rotate-6">
+                    <span className="border-gold/30 bg-gold/10 text-gold flex h-12 w-12 items-center justify-center rounded-xl border transition duration-500 group-hover:-translate-y-1 group-hover:rotate-6">
                       <Icon className="h-5 w-5" aria-hidden />
                     </span>
                     <h3 className="mt-5 font-display text-2xl tracking-wide uppercase">
@@ -249,13 +249,13 @@ function Index() {
             <div key={c.key} className="mt-16">
               <ScrollReveal direction="up" delay={50}>
                 <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4 border-b border-border/60 pb-4">
-                  <div className="flex flex-wrap items-baseline gap-4">
-                    <span className="font-display text-2xl text-gold">{c.no}</span>
-                    <h3 className="font-display text-3xl tracking-wide uppercase md:text-4xl">
+                  <div className="flex flex-wrap items-baseline gap-3 sm:gap-4">
+                    <span className="font-display text-2xl text-gold sm:text-3xl">{c.no}</span>
+                    <h3 className="font-display text-4xl tracking-wide uppercase md:text-5xl">
                       {c.title}
                     </h3>
                     {"subtitle" in c && c.subtitle && (
-                      <span className="rounded-full border border-gold/30 bg-gold/10 px-3 py-0.5 text-xs tracking-wider text-gold uppercase">
+                      <span className="border-gold/30 bg-gold/10 text-gold rounded-full border px-3 py-0.5 text-xs tracking-wider uppercase">
                         {c.subtitle}
                       </span>
                     )}
@@ -322,7 +322,7 @@ function Index() {
                           </div>
                         )}
                         <div className="absolute inset-0 z-20 flex items-center justify-center bg-background/40 opacity-0 backdrop-blur-[2px] transition duration-300 group-hover:opacity-100">
-                          <span className="flex items-center gap-2 rounded-full border border-gold/40 bg-background/90 px-4 py-2 text-xs font-medium tracking-wider text-gold uppercase shadow-xl backdrop-blur">
+                          <span className="border-gold/40 text-gold flex items-center gap-2 rounded-full border bg-background/90 px-4 py-2 text-xs font-medium tracking-wider uppercase shadow-xl backdrop-blur">
                             <ZoomIn className="h-4 w-4" aria-hidden />{" "}
                             {logo ? "View Logo" : "View Full"}
                           </span>
@@ -364,7 +364,7 @@ function Index() {
                       </div>
                       <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-secondary">
                         <div
-                          className="bar-fill h-full rounded-full bg-gradient-to-r from-gold/60 to-gold"
+                          className="bar-fill from-gold/60 to-gold h-full rounded-full bg-gradient-to-r"
                           style={
                             {
                               "--bar-width": `${tool.level}%`,
@@ -402,9 +402,9 @@ function Index() {
             <div className="panel relative overflow-hidden p-6 text-center sm:p-10 md:p-16">
               <span
                 aria-hidden
-                className="absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-gold/10 blur-3xl"
+                className="bg-gold/10 absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full blur-3xl"
               />
-              <p className="relative text-xs tracking-[0.3em] text-gold uppercase">
+              <p className="text-gold relative text-xs tracking-[0.3em] uppercase">
                 Let&apos;s work together
               </p>
               <h2 className="relative mt-4 font-display text-5xl uppercase sm:text-6xl md:text-8xl">
@@ -436,7 +436,7 @@ function Index() {
                   href={PHONE_TEL}
                   className="inline-flex w-full max-w-xs items-center justify-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition hover:bg-secondary sm:w-auto sm:max-w-none sm:text-base"
                 >
-                  <Phone className="h-4 w-4 text-gold" aria-hidden />
+                  <Phone className="text-gold h-4 w-4" aria-hidden />
                   <span>{PHONE_DISPLAY}</span>
                 </a>
               </div>
@@ -450,7 +450,7 @@ function Index() {
           <p>© 2026 Sadeeda · Graphic Designer, Calicut, Kerala</p>
           <a
             href="#top"
-            className="group inline-flex items-center gap-2 text-xs tracking-widest uppercase transition hover:text-gold"
+            className="group hover:text-gold inline-flex items-center gap-2 text-xs tracking-widest uppercase transition"
           >
             Back to top
             <ArrowUp className="h-3.5 w-3.5 transition group-hover:-translate-y-0.5" aria-hidden />

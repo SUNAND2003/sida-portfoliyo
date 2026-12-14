@@ -208,6 +208,20 @@
   opacity: 1;
 }
 
+@keyframes hero-line-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 110%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@utility animate-hero-line {
+  animation: hero-line-up 950ms cubic-bezier(0.16, 1, 0.3, 1) var(--line-delay, 0ms) both;
+}
+
 /* -------------------------------------------------------------------------- *
  * Hero furniture
  * -------------------------------------------------------------------------- */
@@ -305,6 +319,11 @@ section[id] {
   .reveal {
     opacity: 1 !important;
     transition: none !important;
+  }
+  .animate-hero-line {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
   .bar-fill {
     width: var(--bar-width, 100%);

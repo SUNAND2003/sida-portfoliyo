@@ -29,8 +29,8 @@ export function SectionHeading({
           aria-hidden
           className={
             centered
-              ? "h-px w-16 bg-gradient-to-r from-gold/60 to-transparent"
-              : "h-px flex-1 bg-gradient-to-r from-gold/50 via-gold/20 to-transparent"
+              ? "from-gold/60 h-px w-16 bg-gradient-to-r to-transparent"
+              : "from-gold/50 via-gold/20 h-px flex-1 bg-gradient-to-r to-transparent"
           }
         />
       </div>
