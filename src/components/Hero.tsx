@@ -55,7 +55,7 @@ export function Hero() {
       </div>
 
       <div className="flex flex-1 items-center">
-        <div className="mx-auto grid w-full max-w-7xl gap-14 px-5 py-14 md:grid-cols-12 md:items-center md:gap-8 md:py-16 lg:gap-12">
+        <div className="mx-auto grid w-full max-w-7xl gap-10 px-5 py-10 sm:py-12 md:grid-cols-12 md:items-center md:gap-8 md:py-16 lg:gap-12">
           {/* ---------------- Copy ---------------- */}
           <div className="min-w-0 md:col-span-7">
             <ScrollReveal delay={60} distance={22} blur={4}>
@@ -74,7 +74,7 @@ export function Hero() {
               </ScrollReveal>
             </p>
 
-            <h1 className="mt-3 font-display text-[clamp(2.75rem,7vw,6.25rem)] leading-[0.92] tracking-tight uppercase">
+            <h1 className="mt-3 font-display text-[clamp(2.35rem,7.2vw,6.25rem)] leading-[0.92] tracking-tight uppercase">
               <Line delay={220}>Crafting</Line>
               <Line delay={330}>
                 <span className="text-gold">Bold</span> Visuals
@@ -130,7 +130,7 @@ export function Hero() {
 
           {/* ---------------- Portrait ---------------- */}
           <div className="md:col-span-5">
-            <div className="relative mx-auto -translate-y-10 h-[26rem] w-full max-w-[19rem] sm:h-[29rem] sm:-translate-y-12 sm:max-w-[21rem] md:max-w-[18rem] lg:h-[33rem] lg:-translate-y-14 lg:max-w-[22rem]">
+            <div className="relative mx-auto mt-2 h-[24rem] w-full max-w-[18.5rem] sm:h-[28rem] sm:max-w-[20.5rem] md:mt-0 md:h-[29rem] md:max-w-[18rem] md:-translate-y-10 lg:h-[33rem] lg:max-w-[22rem] lg:-translate-y-14">
               <div
                 aria-hidden
                 className="absolute top-1/2 left-1/2 h-[92%] w-[92%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-gold/25"
@@ -164,7 +164,10 @@ export function Hero() {
               </Parallax>
 
               {/* Floating availability card */}
-              <Parallax speed={26} className="absolute -top-5 -left-5 z-20 w-40 sm:-left-8">
+              <Parallax
+                speed={26}
+                className="absolute -top-4 left-0 z-20 w-36 sm:-top-5 sm:-left-8 sm:w-40"
+              >
                 <ScrollReveal delay={520} direction="down" distance={42}>
                   <div className="rotate-3">
                     <div
@@ -188,7 +191,10 @@ export function Hero() {
               </Parallax>
 
               {/* Floating stat chip */}
-              <Parallax speed={16} className="absolute -right-5 bottom-10 z-20 w-32">
+              <Parallax
+                speed={16}
+                className="absolute right-0 bottom-8 z-20 w-28 sm:-right-5 sm:bottom-10 sm:w-32"
+              >
                 <ScrollReveal delay={640} direction="left" distance={40}>
                   <div className="-rotate-3">
                     <div

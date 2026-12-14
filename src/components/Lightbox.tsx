@@ -56,7 +56,7 @@ export function Lightbox({ openId, ids, onSelect, onClose }: LightboxProps) {
       <button
         type="button"
         onClick={onClose}
-        className="absolute top-5 right-5 z-50 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold"
+        className="absolute top-3 right-3 z-50 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold sm:top-5 sm:right-5 sm:h-11 sm:w-11"
         aria-label="Close preview"
       >
         <X className="h-5 w-5" />
@@ -68,10 +68,10 @@ export function Lightbox({ openId, ids, onSelect, onClose }: LightboxProps) {
           e.stopPropagation();
           stepTo(-1);
         }}
-        className="absolute left-4 top-1/2 z-50 flex h-12 w-12 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold"
+        className="absolute top-1/2 left-2 z-50 flex h-10 w-10 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold sm:left-4 sm:h-12 sm:w-12"
         aria-label="Previous image"
       >
-        <ChevronLeft className="h-6 w-6" />
+        <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
       </button>
 
       <button
@@ -80,25 +80,25 @@ export function Lightbox({ openId, ids, onSelect, onClose }: LightboxProps) {
           e.stopPropagation();
           stepTo(1);
         }}
-        className="absolute right-4 top-1/2 z-50 flex h-12 w-12 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold"
+        className="absolute top-1/2 right-2 z-50 flex h-10 w-10 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-border bg-background/80 text-foreground backdrop-blur transition hover:bg-secondary hover:text-gold sm:right-4 sm:h-12 sm:w-12"
         aria-label="Next image"
       >
-        <ChevronRight className="h-6 w-6" />
+        <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
       </button>
 
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative flex max-h-[90vh] max-w-[90vw] flex-col items-center"
+        className="relative flex max-h-[90vh] max-w-[calc(100vw-6rem)] flex-col items-center sm:max-w-[84vw]"
       >
         {currentLogo ? (
           <div
             style={{ backgroundColor: currentLogo.bg }}
-            className="flex max-h-[75vh] w-[88vw] max-w-2xl items-center justify-center rounded-3xl border border-border/80 p-10 shadow-2xl sm:p-16"
+            className="flex h-52 w-[72vw] max-w-lg items-center justify-center rounded-2xl border border-border/80 p-5 shadow-2xl sm:h-72 sm:w-[80vw] sm:p-8"
           >
             <img
               src={img(openId)}
               alt={`${currentLogo.name} logo preview`}
-              className="max-h-[55vh] max-w-[90%] object-contain drop-shadow-xl"
+              className="h-full w-full object-contain"
             />
           </div>
         ) : (

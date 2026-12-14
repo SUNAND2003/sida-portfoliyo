@@ -26,7 +26,7 @@ export const logos: LogoItem[] = [
     id: "logo-hug",
     name: "HUG",
     category: "Mascot & Character",
-    bg: "#D4F3F0",
+    bg: "#FFFFFF",
     file: "logo_hug.svg",
   },
   {
@@ -40,9 +40,8 @@ export const logos: LogoItem[] = [
     id: "logo-desk-to-road",
     name: "DESK TO ROAD",
     category: "Adventure & Travel",
-    bg: "#1C3F3A",
+    bg: "#FFFFFF",
     file: "logo_desk_to_road.svg",
-    dark: true,
   },
   {
     id: "logo-guild-gable",
@@ -55,7 +54,7 @@ export const logos: LogoItem[] = [
     id: "logo-nature-drops",
     name: "nature drops",
     category: "Pure Honey & Organic",
-    bg: "#FAF7F2",
+    bg: "#FFFFFF",
     file: "logo_nature_drops.png",
   },
   {
@@ -90,12 +89,12 @@ export const logos: LogoItem[] = [
     id: "logo-mocha",
     name: "MOCHA",
     category: "Artisan Coffee",
-    bg: "#F3EBE2",
+    bg: "#FFFFFF",
     file: "logo_mocha.png",
   },
   {
     id: "logo-y-studio",
-    name: "Y · Organics",
+    name: "Y",
     category: "Sustainable Living",
     bg: "#FFFFFF",
     file: "logo_y_studio.svg",
@@ -123,6 +122,99 @@ export const img = (id: string): string => {
   );
 };
 
+export const brandingLayout: Record<string, { spanClass: string; boxClass: string }> = {
+  // Row 1: Full-width Nature Drops beekeeper hero banner
+  "050": {
+    spanClass: "sm:col-span-6 md:col-span-12",
+    boxClass: "aspect-[1301/696]",
+  },
+  // Row 2: Wide honey dipper (left 2/3) + tall honey jar with bees (right 1/3)
+  "051": {
+    spanClass: "sm:col-span-4 md:col-span-8",
+    boxClass: "aspect-[3/2] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  "052": {
+    spanClass: "sm:col-span-2 md:col-span-4",
+    boxClass: "aspect-[2/3] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  // Row 3: Full-width Nature Drops identity, typography & color palette board
+  "053": {
+    spanClass: "sm:col-span-6 md:col-span-12",
+    boxClass: "aspect-[2.6/1]",
+  },
+  // Row 4: Three portrait Nature Drops campaign posters
+  "054": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[3/4]" },
+  "055": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[3/4]" },
+  "057": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[3/4]" },
+  // Row 5: Two wide Nature Drops mockups (tote bag + business cards)
+  "056": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+  "058": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+  // Row 6: Full-width MOCHA warm sand hero banner
+  "059": {
+    spanClass: "sm:col-span-6 md:col-span-12",
+    boxClass: "aspect-[3/1]",
+  },
+  // Row 7: MOCHA terracotta swatch, sage swatch & 3-bar palette
+  "065": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  "066": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  "067": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  // Row 8: Wide MOCHA typography specimen (left 2/3) + espresso cup mockup (right 1/3)
+  "064": {
+    spanClass: "sm:col-span-4 md:col-span-8",
+    boxClass: "aspect-[16/10] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  "062": {
+    spanClass: "sm:col-span-2 md:col-span-4",
+    boxClass: "aspect-[3/4] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  // Row 9: Three portrait MOCHA mockups (wall sign, pastry box, round blade sign)
+  "063": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
+  "060": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
+  "061": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
+};
+
+export const packagingLayout: Record<string, { spanClass: string; boxClass: string }> = {
+  // Rows 1 & 2: Two 3-column rows of product pouches, jars & boxes
+  "130": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "131": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "159": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "140": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "150": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "135": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  // Row 3: Full-width Nutrova 4-pouch lineup hero banner
+  "144": { spanClass: "sm:col-span-6 md:col-span-12", boxClass: "aspect-[2.04/1]" },
+};
+
+export const printLayout: Record<string, { spanClass: string; boxClass: string }> = {
+  // Row 1: Vertical boAt billboard (5/12) + wide VOGUE magazine spread (7/12)
+  "114": {
+    spanClass: "sm:col-span-2 md:col-span-5",
+    boxClass: "aspect-[5/6] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  "118": {
+    spanClass: "sm:col-span-4 md:col-span-7",
+    boxClass: "aspect-[3/2] sm:aspect-auto sm:h-[260px] md:h-[310px] lg:h-[420px] xl:h-[510px]",
+  },
+  // Row 2: Wide Interniator business card (7/12) + handbag billboard (5/12)
+  "122": {
+    spanClass: "sm:col-span-4 md:col-span-7",
+    boxClass: "aspect-[3/2] sm:aspect-auto sm:h-[230px] md:h-[270px] lg:h-[360px] xl:h-[440px]",
+  },
+  "126": {
+    spanClass: "sm:col-span-2 md:col-span-5",
+    boxClass: "aspect-[6/5] sm:aspect-auto sm:h-[230px] md:h-[270px] lg:h-[360px] xl:h-[440px]",
+  },
+  // Row 3: Two equal business card mockups (Nature Drops & Redmoon)
+  "145": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+  "146": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+};
+
+export const workEditorialLayout: Record<string, { spanClass: string; boxClass: string }> = {
+  ...brandingLayout,
+  ...packagingLayout,
+  ...printLayout,
+};
+
 export const categories = [
   {
     key: "logo",
@@ -135,24 +227,60 @@ export const categories = [
     key: "branding",
     no: "02",
     title: "Branding",
-    ids: ["060", "061", "062", "056", "047", "049"],
+    ids: [
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "057",
+      "056",
+      "058",
+      "059",
+      "065",
+      "066",
+      "067",
+      "064",
+      "062",
+      "063",
+      "060",
+      "061",
+    ],
   },
   {
     key: "social",
     no: "03",
     title: "Social Media",
-    ids: ["076", "075", "077", "086", "090", "096", "097", "100", "101", "104", "105"],
+    ids: [
+      "075",
+      "090",
+      "078",
+      "086",
+      "101",
+      "079",
+      "080",
+      "096",
+      "081",
+      "082",
+      "083",
+      "097",
+      "104",
+      "105",
+      "084",
+      "100",
+    ],
   },
   {
     key: "packaging",
     no: "04",
     title: "Packaging",
-    ids: ["144", "130", "135", "150", "159", "140"],
+    ids: ["130", "131", "159", "140", "150", "135", "144"],
   },
   {
     key: "print",
     no: "05",
     title: "Print Media",
-    ids: ["114", "118", "122", "126", "146"],
+    ids: ["114", "118", "122", "126", "145", "146"],
   },
 ] as const;

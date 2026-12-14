@@ -36,10 +36,14 @@ export function SectionHeading({
       </div>
 
       {centered ? (
-        <h2 className="mt-4 font-display text-5xl uppercase leading-[0.95] md:text-6xl">{title}</h2>
+        <h2 className="mt-4 font-display text-4xl uppercase leading-[0.95] sm:text-5xl md:text-6xl">
+          {title}
+        </h2>
       ) : (
         <div className="mt-4 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
-          <h2 className="font-display text-5xl uppercase leading-[0.95] md:text-7xl">{title}</h2>
+          <h2 className="font-display text-4xl uppercase leading-[0.95] sm:text-5xl md:text-6xl lg:text-7xl">
+            {title}
+          </h2>
           {action && <div className="w-full lg:w-auto">{action}</div>}
         </div>
       )}
