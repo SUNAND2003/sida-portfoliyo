@@ -88,7 +88,10 @@ const aboutCards = [
     ],
   },
   { title: "Education", items: ["B.Com", "Diploma in Graphic Design", "Skillopt, Nilambur"] },
-  { title: "Software", items: ["Photoshop", "Illustrator", "InDesign", "Canva", "Figma"] },
+  {
+    title: "Software",
+    items: ["Photoshop", "Illustrator", "InDesign", "Canva", "Figma", "Premiere Pro (Basic)"],
+  },
   { title: "Soft skills", items: ["Attention to detail", "Creative thinking", "Time management"] },
   { title: "Interests", items: ["Design", "Art & Craft"] },
   { title: "Languages", items: ["Malayalam (Native)", "English (Intermediate)"] },
