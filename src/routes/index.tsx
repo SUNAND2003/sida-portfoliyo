@@ -71,10 +71,11 @@ const services = [
 ];
 
 const tools = [
-  { name: "Adobe Photoshop", level: 90 },
-  { name: "Adobe Illustrator", level: 85 },
-  { name: "Adobe InDesign", level: 75 },
-  { name: "Canva", level: 95 },
+  { name: "Adobe Photoshop", level: 100 },
+  { name: "Adobe Illustrator", level: 100 },
+  { name: "Adobe InDesign", level: 95 },
+  { name: "Canva", level: 100 },
+  { name: "Figma", level: 85 },
 ];
 
 const aboutCards = [
@@ -87,7 +88,7 @@ const aboutCards = [
     ],
   },
   { title: "Education", items: ["B.Com", "Diploma in Graphic Design", "Skillopt, Nilambur"] },
-  { title: "Software", items: ["Photoshop", "Illustrator", "InDesign", "Canva"] },
+  { title: "Software", items: ["Photoshop", "Illustrator", "InDesign", "Canva", "Figma"] },
   { title: "Soft skills", items: ["Attention to detail", "Creative thinking", "Time management"] },
   { title: "Interests", items: ["Design", "Art & Craft"] },
   { title: "Languages", items: ["Malayalam (Native)", "English (Intermediate)"] },
@@ -121,9 +122,9 @@ function Index() {
             <ScrollReveal className="md:col-span-2">
               <div className="panel flex h-full flex-col justify-between gap-6 p-6 sm:gap-8 sm:p-8 md:p-10">
                 <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
-                  I&apos;m a junior graphic designer based in Calicut, Kerala, working across
-                  branding, social media, packaging and print. I like ideas that are simple, warm
-                  and easy to remember — and I keep polishing until the details are right.
+                  I&apos;m a graphic designer based in Calicut, Kerala, working across branding,
+                  social media, packaging and print. I like ideas that are simple, warm and easy to
+                  remember — and I keep polishing until the details are right.
                 </p>
                 <div className="text-gold flex items-center gap-3 text-xs tracking-[0.25em] uppercase">
                   <span className="relative flex h-1.5 w-1.5">
