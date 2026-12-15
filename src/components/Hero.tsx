@@ -1,7 +1,6 @@
 import { type CSSProperties, type ReactNode } from "react";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, FileText } from "lucide-react";
 import { img } from "@/lib/work";
-import { WHATSAPP_URL } from "@/lib/contact";
 import { CountUp } from "./CountUp";
 import { Marquee } from "./Marquee";
 import { Parallax } from "./Parallax";
@@ -98,13 +97,13 @@ export function Hero() {
                   <ArrowDown className="h-4 w-4 transition group-hover:translate-y-0.5" />
                 </a>
                 <a
-                  href={WHATSAPP_URL}
+                  href="/Sadeeda-T-Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group hover:border-gold/60 hover:text-gold inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition sm:px-7 sm:py-3.5 sm:text-base"
                 >
-                  Let&apos;s talk
-                  <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  <FileText className="h-4 w-4 text-gold" aria-hidden />
+                  Resume
                 </a>
               </div>
             </ScrollReveal>
