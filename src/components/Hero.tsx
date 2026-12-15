@@ -66,7 +66,7 @@ export function Hero() {
 
             <p className="mt-6 text-[11px] leading-relaxed tracking-[0.3em] text-muted-foreground uppercase sm:text-xs">
               <ScrollReveal as="span" className="block" delay={140} distance="110%">
-                Hi, I&apos;m Sadeeda — Junior Graphic Designer
+                Hi, I&apos;m Sadeeda — Graphic Designer
               </ScrollReveal>
             </p>
 

@@ -83,7 +83,7 @@ const aboutCards = [
     title: "Experience",
     items: [
       "Graphic Designer — Hexa Branding",
-      "Junior Graphic Designer — Escent",
+      "Graphic Designer — Escent",
       "Graphic Designer — Monochrome FX",
     ],
   },
