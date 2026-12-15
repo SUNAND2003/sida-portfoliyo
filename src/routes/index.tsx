@@ -46,27 +46,56 @@ const services = [
     icon: Palette,
     title: "Brand Identity",
     description:
-      "Logos, wordmarks and identity systems that give a business a face people remember.",
-    tags: ["Logo design", "Brand marks", "Guidelines"],
+      "Creating distinctive brand identities that communicate a business's personality, values and vision.",
+    tags: [
+      "Logo Design",
+      "Visual Identity",
+      "Brand Guidelines",
+      "Typography & Colour Palette",
+      "Brand Stationery",
+      "Brand Collaterals",
+    ],
   },
   {
     icon: Instagram,
     title: "Social Media",
     description:
-      "Scroll-stopping creatives, campaign sets and templates built to perform feed by feed.",
-    tags: ["Carousels", "Campaign sets", "Templates"],
+      "Creating engaging social media visuals that strengthen brand presence and connect with the right audience.",
+    tags: [
+      "Social Media Posts",
+      "Carousel Design",
+      "Campaign Creatives",
+      "Story Design",
+      "Social Media Templates",
+      "Ad Creatives",
+    ],
   },
   {
     icon: Package,
-    title: "Packaging",
-    description: "Labels and packaging that feel premium on the shelf and make sense in the hand.",
-    tags: ["Labels", "Boxes", "Mockups"],
+    title: "Packaging Design",
+    description:
+      "Designing impactful packaging that reflects brand identity, enhances product appeal and creates a memorable unboxing experience.",
+    tags: [
+      "Product Packaging",
+      "Label Design",
+      "Box & Pouch Design",
+      "Packaging Mockups",
+      "Brand Packaging",
+    ],
   },
   {
     icon: Printer,
-    title: "Print & Collateral",
-    description: "Posters, brochures, menus and print media — press-ready and pixel perfect.",
-    tags: ["Posters", "Brochures", "Menus"],
+    title: "Print & Collateral Design",
+    description:
+      "Designing professional print materials and brand collaterals that communicate your brand consistently across every touchpoint.",
+    tags: [
+      "Brochure Design",
+      "Business Cards",
+      "Company Profiles",
+      "Flyer & Poster Design",
+      "Catalogue Design",
+      "Brand Stationery",
+    ],
   },
 ];
 
@@ -187,28 +216,32 @@ function Index() {
             {services.map((service, i) => {
               const Icon = service.icon;
               return (
-                <ScrollReveal key={service.title} delay={i * 90} direction="up">
-                  <div className="group panel relative h-full overflow-hidden p-7 transition-all duration-500 hover:-translate-y-1 hover:border-gold/50 hover:shadow-2xl hover:shadow-gold/10">
+                <ScrollReveal key={service.title} delay={i * 90} direction="up" className="h-full">
+                  <div className="group panel relative flex h-full flex-col overflow-hidden p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold/50 hover:shadow-2xl hover:shadow-gold/10">
                     <span
                       aria-hidden
                       className="bg-gold/10 absolute -top-12 -right-12 h-32 w-32 rounded-full opacity-0 blur-2xl transition duration-500 group-hover:opacity-100"
                     />
-                    <span className="border-gold/30 bg-gold/10 text-gold flex h-12 w-12 items-center justify-center rounded-xl border transition duration-500 group-hover:-translate-y-1 group-hover:rotate-6">
+                    <span className="border-gold/30 bg-gold/10 text-gold flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border transition duration-500 group-hover:-translate-y-1 group-hover:rotate-6">
                       <Icon className="h-5 w-5" aria-hidden />
                     </span>
-                    <h3 className="mt-5 font-display text-2xl tracking-wide uppercase">
+                    <h3 className="mt-5 font-display text-2xl leading-tight tracking-wide uppercase lg:min-h-[3.25rem]">
                       {service.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground lg:min-h-[5.5rem]">
                       {service.description}
                     </p>
-                    <ul className="mt-5 flex flex-wrap gap-2">
+                    <ul className="mt-5 space-y-2 border-t border-border/60 pt-4">
                       {service.tags.map((tag) => (
                         <li
                           key={tag}
-                          className="rounded-full border border-border px-3 py-1 text-[11px] tracking-wider text-muted-foreground uppercase"
+                          className="flex items-center gap-2.5 text-[11px] font-medium tracking-[0.12em] text-foreground/85 uppercase"
                         >
-                          {tag}
+                          <span
+                            className="bg-gold/80 h-1.5 w-1.5 shrink-0 rounded-full"
+                            aria-hidden
+                          />
+                          <span>{tag}</span>
                         </li>
                       ))}
                     </ul>
