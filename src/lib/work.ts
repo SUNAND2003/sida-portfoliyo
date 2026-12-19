@@ -44,11 +44,11 @@ export const logos: LogoItem[] = [
     file: "logo_desk_to_road.svg",
   },
   {
-    id: "logo-guild-gable",
-    name: "Guild & Gable",
-    category: "Architecture & Interior",
+    id: "logo-agrashala",
+    name: "Agrashala Thairisaad",
+    category: "Hospitality & Cuisine",
     bg: "#FFFFFF",
-    file: "logo_guild_gable.svg",
+    file: "logo_agrashala.svg",
   },
   {
     id: "logo-nature-drops",
@@ -93,11 +93,11 @@ export const logos: LogoItem[] = [
     file: "logo_mocha.png",
   },
   {
-    id: "logo-y-studio",
-    name: "Y",
-    category: "Sustainable Living",
+    id: "logo-guild-gable",
+    name: "Guild & Gable",
+    category: "Architecture & Interior",
     bg: "#FFFFFF",
-    file: "logo_y_studio.svg",
+    file: "logo_guild_gable.svg",
   },
   {
     id: "logo-golf-lab",
@@ -171,18 +171,37 @@ export const brandingLayout: Record<string, { spanClass: string; boxClass: strin
   "063": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
   "060": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
   "061": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[5/7]" },
+  // Row 10: Full-width Bystander hero banner
+  "068": {
+    spanClass: "sm:col-span-6 md:col-span-12",
+    boxClass: "aspect-[3/1]",
+  },
+  // Row 11: Bystander navy variant, emerald variant & 2-bar palette
+  "069": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  "070": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  "071": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-square" },
+  // Row 12: Bystander Poppins typography (left) + business cards mockup (right)
+  "072": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+  "073": { spanClass: "sm:col-span-3 md:col-span-6", boxClass: "aspect-[3/2]" },
+  // Rows 13 & 14: Six Bystander brand & hiring posters
+  "074": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
+  "085": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
+  "087": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
+  "088": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
+  "089": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
+  "091": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[4/5]" },
 };
 
 export const packagingLayout: Record<string, { spanClass: string; boxClass: string }> = {
   // Rows 1 & 2: Two 3-column rows of product pouches, jars & boxes
   "130": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
   "131": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
-  "159": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "135": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
   "140": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
   "150": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
-  "135": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
+  "136": { spanClass: "sm:col-span-2 md:col-span-4", boxClass: "aspect-[14/15]" },
   // Row 3: Full-width Nutrova 4-pouch lineup hero banner
-  "144": { spanClass: "sm:col-span-6 md:col-span-12", boxClass: "aspect-[2.04/1]" },
+  "144": { spanClass: "sm:col-span-6 md:col-span-12", boxClass: "aspect-[3/2]" },
 };
 
 export const printLayout: Record<string, { spanClass: string; boxClass: string }> = {
@@ -246,6 +265,18 @@ export const categories = [
       "063",
       "060",
       "061",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "085",
+      "087",
+      "088",
+      "089",
+      "091",
     ],
   },
   {
@@ -262,20 +293,20 @@ export const categories = [
       "080",
       "096",
       "081",
-      "082",
-      "083",
+      "092",
+      "093",
       "097",
-      "104",
-      "105",
-      "084",
-      "100",
+      "094",
+      "095",
+      "098",
+      "099",
     ],
   },
   {
     key: "packaging",
     no: "04",
     title: "Packaging",
-    ids: ["130", "131", "159", "140", "150", "135", "144"],
+    ids: ["130", "131", "135", "140", "150", "136", "144"],
   },
   {
     key: "print",

@@ -154,9 +154,10 @@ function Index() {
             <ScrollReveal className="md:col-span-2">
               <div className="panel flex h-full flex-col justify-between gap-6 p-6 sm:gap-8 sm:p-8 md:p-10">
                 <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
-                  I&apos;m a graphic designer based in Calicut, Kerala, working across branding,
-                  social media, packaging and print. I like ideas that are simple, warm and easy to
-                  remember — and I keep polishing until the details are right.
+                  I am a passionate Graphic Designer based in Kerala, specializing in branding, logo
+                  design, social media creatives, posters, and packaging design. I enjoy creating
+                  visually engaging designs and continuously improving my skills to deliver
+                  impactful visual solutions.
                 </p>
                 <div className="text-gold flex items-center gap-3 text-xs tracking-[0.25em] uppercase">
                   <span className="relative flex h-1.5 w-1.5">
@@ -306,10 +307,10 @@ function Index() {
               <div
                 className={
                   c.key === "logo"
-                    ? "columns-2 gap-4 sm:gap-6 lg:columns-3"
+                    ? "grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3"
                     : c.key === "branding" || c.key === "packaging" || c.key === "print"
                       ? "grid grid-cols-1 gap-4 sm:grid-cols-6 sm:gap-5 md:grid-cols-12"
-                      : "grid grid-cols-2 gap-3.5 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4"
+                      : "grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-4"
                 }
               >
                 {c.ids.map((id, idx) => {
@@ -321,11 +322,7 @@ function Index() {
                       key={id}
                       delay={isSocial ? (idx % 4) * 80 : (idx % 3) * 100}
                       direction="up"
-                      className={
-                        c.key === "logo"
-                          ? "mb-4 break-inside-avoid sm:mb-6"
-                          : (eLayout?.spanClass ?? "")
-                      }
+                      className={eLayout?.spanClass ?? ""}
                     >
                       <button
                         type="button"
@@ -334,7 +331,7 @@ function Index() {
                         className="group relative block h-full w-full cursor-pointer overflow-hidden rounded-xl border border-border bg-card transition-all duration-500 hover:border-gold/60 hover:shadow-2xl hover:shadow-gold/10 sm:rounded-2xl"
                       >
                         {logo ? (
-                          <div className="flex h-28 items-center justify-center p-3 sm:h-40 sm:p-5">
+                          <div className="flex aspect-[16/10] items-center justify-center p-4 sm:p-6">
                             <img
                               src={img(id)}
                               alt={`${logo.name} logo`}
@@ -358,9 +355,9 @@ function Index() {
                             />
                           </div>
                         )}
-                        <div className="absolute inset-0 z-20 flex items-center justify-center bg-background/40 opacity-0 backdrop-blur-[2px] transition duration-300 group-hover:opacity-100">
-                          <span className="border-gold/40 text-gold flex items-center gap-2 rounded-full border bg-background/90 px-4 py-2 text-xs font-medium tracking-wider uppercase shadow-xl backdrop-blur">
-                            <ZoomIn className="h-4 w-4" aria-hidden />{" "}
+                        <div className="pointer-events-none absolute right-3 bottom-3 z-20 hidden opacity-0 transition duration-300 group-hover:opacity-100 sm:flex">
+                          <span className="border-gold/40 text-gold flex items-center gap-1.5 rounded-full border bg-background/90 px-3 py-1.5 text-[11px] font-medium tracking-wider uppercase shadow-lg backdrop-blur">
+                            <ZoomIn className="h-3.5 w-3.5" aria-hidden />{" "}
                             {logo ? "View Logo" : "View Full"}
                           </span>
                         </div>
